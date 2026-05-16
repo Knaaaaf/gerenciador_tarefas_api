@@ -1,6 +1,6 @@
 # Gerenciador de Tarefas API
 
-API RESTful para gerenciamento de tarefas construída com **Django 5** e **Django REST Framework**.
+API RESTful para gerenciamento de tarefas construída com **Django 5** e **Django REST Framework**. -- Klayton Anacleto - 01812049 -- 
 
 ---
 
